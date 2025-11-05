@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../Photos/bg.jpg) no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.container {
+    margin: 40px 50px;
+}
+
+#navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+#navbar h1 {
+    color: white;
+    font-size: 67px;
+    margin: 5px 30px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+span {
+    color: #1f0f0a;
+}
+
+#navbar p {
+    position: absolute;
+    margin-top: 100px;
+    margin-left: 70px;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.list {
+    display: flex;
+}
+
+.list li {
+    list-style: none;
+}
+
+.list li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 20px;
+    margin: 0 5px;
+    font-size: 25px;
+    font-weight: 600;
+    transition: 0.4s ease;
+}
+
+.list li a:hover {
+    color: #1f0f0a;
+    padding: 7px 25px;
+    border-bottom: 2px solid white;
+}
+
+#home {
+    height: 300px;
+    margin-top: 110px;
+    margin-left: 30px;
+}
+
+#home h1 {
+    color: white;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+#home p {
+    color: rgb(250, 248, 227);
+    font-size: 15px;
+    padding-top: 12px;
+    width: 350px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.btn {
+    background-color: #1f0f0a;
+    color: white;
+    font-size: 15px;
+    padding: 7px 25px;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    transition: 0.4s ease;
+}
+
+.btn:hover {
+    background: none;
+    border: 2px solid #1f0f0a;
+}
+
+@media screen and (max-width: 1100px) {
+    #navbar {
+        flex-direction: column;
+    }
+
+    #navbar h1 {
+        font-size: 80px;
+    }
+
+    #navbar p {
+        position: relative;
+        right: 40px;
+        top: -100px;
+        font-size: 30px;
+    }
+
+    .list {
+        flex-wrap: wrap;
+    }
+
+    .list li {
+        position: relative;
+        top: -70px;
+    }
+
+    .list li a {
+        margin: 0px 0px;
+        padding: 10px 10px;
+    }
+
+    #home {
+        margin-top: 30px;
+        margin-left: 70px;
+    }
+
+    #home h1 {
+        font-size: 45px;
+    }
+
+    #home p {
+        font-size: 18px;
+    }
+
+    .btn {
+        font-size: 20px;
+    }
+}
